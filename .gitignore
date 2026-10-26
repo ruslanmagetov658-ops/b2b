@@ -1,0 +1,6 @@
+/artifacts/
+/dist/
+__pycache__/
+*.pyc
+/site/local/var/
+/.env

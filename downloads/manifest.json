@@ -1,0 +1,87 @@
+{
+  "target": "new.comfysan.ru",
+  "site_id": "s2",
+  "catalog_iblock": 60,
+  "files": {
+    "bitrix/templates/aspro_max/components/bitrix/sale.personal.section/main/index.php": {
+      "sha256": "9b8712faf7e4bee4729f2324f561aef23d3583a296ec6b24b4023c22ff554629",
+      "original_sha256": "f6d0f5d14e30452088f4fc9a60db626482f651997aebca4016a6284b18800816"
+    },
+    "bitrix/templates/aspro_max/components/bitrix/sale.personal.section/main/template.php": {
+      "sha256": "dc8ddf00d72bef2858320be30202e24b38f813d37d8a3ab7072433955b78f266",
+      "original_sha256": "671ef7085e9ad0ec091ced5a0838109d4a682d0865f4b47de3c045115bfb4951"
+    },
+    "local/components/comfysan/partner.cabinet/component.php": {
+      "sha256": "a2652a73e8b64a4dad7f0e3dc33bf56b67c438673c3f1c2bc130cc2e7e628ccf",
+      "original_sha256": "d0a22de86b7ad4f30522b8c5e460ab57a77013ef480ae102945d85c954778a63"
+    },
+    "local/components/comfysan/partner.cabinet/portal.php": {
+      "sha256": "41e2bc4585b6def5a08b7e8ed5f2e3506f9b28c7c1f9a9c020afc52c17367bf9",
+      "original_sha256": null
+    },
+    "local/components/comfysan/partner.cabinet/templates/b2b/materials.php": {
+      "sha256": "6720bc9db0b1140a927306800fc7c9b5eb8d62bfe7c2a4532f5a367c004cbf31",
+      "original_sha256": null
+    },
+    "local/components/comfysan/partner.cabinet/templates/b2b/portal.css": {
+      "sha256": "a1048f4c880714da29a523caf03c60ca1d487221672b023746d76a2505e74f4b",
+      "original_sha256": null
+    },
+    "local/components/comfysan/partner.cabinet/templates/b2b/style.css": {
+      "sha256": "57d9b071d3a9895b0a56ca8519805362a35d05f6a5f2ade67aa7223928a7c9b6",
+      "original_sha256": null
+    },
+    "local/components/comfysan/partner.cabinet/templates/b2b/style.min.css": {
+      "sha256": "57d9b071d3a9895b0a56ca8519805362a35d05f6a5f2ade67aa7223928a7c9b6",
+      "original_sha256": null
+    },
+    "local/components/comfysan/partner.cabinet/templates/b2b/template.php": {
+      "sha256": "0b1e5fe9a419e14745ce0ee9f2293fcad2b33b5c305b5f5e8279694912a2eb34",
+      "original_sha256": null
+    },
+    "local/components/comfysan/partner.cabinet/templates/b2b/views/catalog.php": {
+      "sha256": "a1e85aac6462cf4cc41e6a64ef69bd85f86418b0de4cc2fdec20fdc2495648a0",
+      "original_sha256": null
+    },
+    "local/components/comfysan/partner.cabinet/templates/b2b/views/documents.php": {
+      "sha256": "4d8a96d4e3af1095c4e0cb107ba0dbaa4da18d3cc68cbe935ea88d22dbc6f767",
+      "original_sha256": null
+    },
+    "local/components/comfysan/partner.cabinet/templates/b2b/views/orders.php": {
+      "sha256": "d98b000bdb3178f91b26a5de7099102c709603fdfd23a99092e716c016b18102",
+      "original_sha256": null
+    },
+    "local/components/comfysan/partner.cabinet/templates/b2b/views/requests.php": {
+      "sha256": "209f7b1223c00f28d2a07b60f1c6009d28b25d22a75886c0b15833e6a974af9d",
+      "original_sha256": null
+    },
+    "local/components/comfysan/partner.cabinet/templates/b2b/views/reserves.php": {
+      "sha256": "93bf3fd570782229095b5515aa8271dc047ddfa209ce5e78d35ce866ae602376",
+      "original_sha256": null
+    },
+    "local/php_interface/comfysan/partner_cabinet.php": {
+      "sha256": "e34aa878d75d774878deef7ce26b73c2bb98c9fc8c98d865e44fd4fe7018ea3e",
+      "original_sha256": "7a83d8e7484d118ef46b49bf61eeb10d350ddbc7602ccb809ee3fe981f80c940"
+    },
+    "local/php_interface/comfysan/partner_portal.php": {
+      "sha256": "ee799c9b8141401c7bcae0a87d8927aec87058391ddbc965c6ae922ba9a69c55",
+      "original_sha256": null
+    },
+    "local/php_interface/comfysan/portal/Catalog.php": {
+      "sha256": "6c3288d2bb821c11a086b05d48dc19916303211ab19e6a4e21ed5d5a85f82933",
+      "original_sha256": null
+    },
+    "local/php_interface/comfysan/portal/Orders.php": {
+      "sha256": "3911d7d9a2b2058ac2ac41a1b5f8057790445e9234a667e065b262bf4bdd799b",
+      "original_sha256": null
+    },
+    "local/php_interface/comfysan/portal/Requests.php": {
+      "sha256": "cd5728e5488a928ad5083c84b72e19c9f4d9ffb97a586e4f1ce8951ebe3c0791",
+      "original_sha256": null
+    },
+    "local/tools/comfysan-portal-download.php": {
+      "sha256": "850278f89855dd457e1b849fd98d6753b6a97976bb09be4c3a4c7dc8c760c2f7",
+      "original_sha256": null
+    }
+  }
+}
